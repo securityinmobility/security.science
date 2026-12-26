@@ -11,7 +11,7 @@ We publish open positions at:
 https://www.thi.de/en/career/who-we-are-looking-for/
 
 Still a student?
-We regularly have open positions for students who want to step foot into academia and/or work on cybersecurity topics. Make sure to {{<cloakemail display="send us an E-Mail!" address="jakob.loew@thi.de">}}.
+We regularly have open positions for students who want to step foot into academia and/or work on cybersecurity topics. Make sure to {{<cloakemail display="send us an E-Mail!" address="dominik.bayerl@carissma.eu">}}.
 No cover letters please, CV is enough!
 
 # Thesis Topics
