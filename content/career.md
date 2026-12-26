@@ -11,7 +11,7 @@ We publish open positions at:
 https://www.thi.de/en/career/who-we-are-looking-for/
 
 Still a student?
-We regularly have open positions for students who want to step foot into academia and/or work on cybersecurity topics. Make sure to {{<cloakemail display="send us an E-Mail!" address="jakob.loew@thi.de">}}.
+We regularly have open positions for students who want to step foot into academia and/or work on cybersecurity topics. Make sure to {{<cloakemail display="send us an E-Mail!" address="dominik.bayerl@carissma.eu">}}.
 No cover letters please, CV is enough!
 
 # Thesis Topics
@@ -23,15 +23,6 @@ You will usually be supervised by the PhD students and graded + supervised by on
 | Category | Short description | Contact person |
 | -------- | ----------------- | -------------- |
 | Software Analysis | [Binary Fuzzing Harness Generation]({{< ref "/thesis/binary-fuzzing.md" >}}) | {{<cloakemail display="Dominik Bayerl" address="dominik.bayerl@carissma.eu">}} |
-| Charging | Analysis of Volkswagens proprietary bidirectional charging protocol | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Charging | Analysis of BMWs bidirectional charging protocol | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Charging | Analysis of Teslas proprietary charging protocol | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Charging | ISO15118 charging protocol pentesting | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Charging | ISO15118 charging protocol fuzzing | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Charging | ISO15118 charging protocol implementation fingerprinting | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Artificial Intelligence | Using image recognition to identify charging stations in street view images. | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Compilers | (Cybersecurity enhancing )Compiler Engineering | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
-| Compilers | (Cybersecurity enhancing )JIT-Compilation Library Engineering [[1]](https://www.gnu.org/software/libjit/) | {{<cloakemail display="Jakob Löw" address="jakob.loew@carissma.eu">}} |
 | Software Analysis | A Systematic Comparison and Analysis of Typesetting System Projects | {{<cloakemail display="Thomas Hutzelmann" address="thomas.hutzelmann@thi.de">}} |
 | Software Analysis | A Systematic Mapping Study of Intrusion Detection Approaches for Automotive Networks | {{<cloakemail display="Thomas Hutzelmann" address="thomas.hutzelmann@thi.de">}} |
 | Software Analysis | On Using Large Language Models for Compositional Program Analysis | {{<cloakemail display="Thomas Hutzelmann" address="thomas.hutzelmann@thi.de">}} |
